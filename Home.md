@@ -17,4 +17,3 @@ Brand Consistency – Ensuring all content aligns with the brand’s voice, valu
 
 **Effective social media managers combine creativity with data-driven decision-making to maximize reach and engagement.**
 
-[learn more about social media management](ahmdadnan.com)
